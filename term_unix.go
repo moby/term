@@ -1,4 +1,4 @@
-//go:build !js && !wasip1 && !windows
+//go:build !js && !plan9 && !wasip1 && !windows
 
 package term
 

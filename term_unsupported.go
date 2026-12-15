@@ -1,4 +1,4 @@
-//go:build js || wasip1
+//go:build js || plan9 || wasip1
 
 package term
 
