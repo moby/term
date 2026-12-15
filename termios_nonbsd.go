@@ -1,4 +1,4 @@
-//go:build !darwin && !freebsd && !js && !netbsd && !openbsd && !wasip1 && !windows
+//go:build !darwin && !dragonfly && !freebsd && !js && !netbsd && !openbsd && !wasip1 && !windows
 
 package term
 
