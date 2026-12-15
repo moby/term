@@ -1,4 +1,4 @@
-//go:build !windows
+//go:build !plan9 && !windows
 
 package term
 
